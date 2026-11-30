@@ -7,10 +7,8 @@
 
 [General]
 ipv6-vif = off
-include-tun = 192.168.6.240/32,192.168.6.241/32,10.7.0.1/32,10.7.1.1/32
+include-tun = 192.168.6.240/32,192.168.6.241/32
 
 [IP Rewrite]
 192.168.6.240 = reflect
 192.168.6.241 = reflect
-10.7.0.1 = reflect
-10.7.1.1 = reflect
