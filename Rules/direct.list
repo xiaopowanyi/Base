@@ -47,6 +47,7 @@ DOMAIN,xiaoya.host
 DOMAIN,ztsub.dpdns.org
 
 # --- 域名后缀匹配 ---
+DOMAIN-SUFFIX,eu.org
 DOMAIN-SUFFIX,11.loseremby.org
 DOMAIN-SUFFIX,528529.xyz
 DOMAIN-SUFFIX,95516.com
