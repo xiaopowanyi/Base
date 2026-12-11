@@ -24,6 +24,11 @@ DOMAIN-SUFFIX,workers.dev
 DOMAIN-SUFFIX,wx.sb
 DOMAIN-SUFFIX,yltfspace.com
 DOMAIN-SUFFIX,blob.core.windows.net
+DOMAIN-SUFFIX,epicgames.com
+DOMAIN-SUFFIX,epicgames.dev
+DOMAIN-SUFFIX,helpshift.com
+DOMAIN-SUFFIX,paragon.com
+DOMAIN-SUFFIX,unrealengine.com
 
 # --- 域名关键字匹配 ---
 DOMAIN-KEYWORD,meta
