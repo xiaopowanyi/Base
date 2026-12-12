@@ -210,3 +210,11 @@ tun:
   # 4. 精准阻止 YouTube / GoogleVideo 的 QUIC (UDP 443)，解决 YouTube 报“未联网”并秒开网页，同时不误杀国内 HTTP/3
   - AND,((DST-PORT,443),(NETWORK,UDP),(DOMAIN-SUFFIX,googlevideo.com)),REJECT
   - AND,((DST-PORT,443),(NETWORK,UDP),(DOMAIN-SUFFIX,youtube.com)),REJECT
+  - AND,((DST-PORT,443),(NETWORK,UDP),(DOMAIN-SUFFIX,googleapis.com)),REJECT
+  - AND,((DST-PORT,443),(NETWORK,UDP),(DOMAIN-SUFFIX,googleapis.cn)),REJECT
+  - AND,((DST-PORT,443),(NETWORK,UDP),(DOMAIN-SUFFIX,google.com)),REJECT
+  - AND,((DST-PORT,443),(NETWORK,UDP),(DOMAIN-SUFFIX,gstatic.com)),REJECT
+  - AND,((DST-PORT,443),(NETWORK,UDP),(DOMAIN-SUFFIX,googleusercontent.com)),REJECT
+  - AND,((DST-PORT,443),(NETWORK,UDP),(DOMAIN-SUFFIX,ggpht.com)),REJECT
+  - AND,((DST-PORT,443),(NETWORK,UDP),(DOMAIN-SUFFIX,gvt1.com)),REJECT
+  - AND,((DST-PORT,443),(NETWORK,UDP),(DOMAIN-SUFFIX,xn--ngstr-lra8j.com)),REJECT
